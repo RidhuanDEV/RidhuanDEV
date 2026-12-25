@@ -2,23 +2,23 @@
 <rect width="495" height="259" rx="6" fill="#1a1b27" stroke="#2f3146"/>
 <text x="25" y="35" fill="#70a5fd" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="18" font-weight="600">Most Used Languages</text>
 <clipPath id="c"><rect x="25" y="55" width="445" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="25.00" y="55" width="161.45" height="10" fill="#3178c6"/>
-<rect x="186.45" y="55" width="115.44" height="10" fill="#3572A5"/>
-<rect x="301.89" y="55" width="77.11" height="10" fill="#f1e05a"/>
-<rect x="379.00" y="55" width="30.14" height="10" fill="#4F5D95"/>
-<rect x="409.14" y="55" width="17.26" height="10" fill="#00ADD8"/>
-<rect x="426.41" y="55" width="12.38" height="10" fill="#178600"/>
-<rect x="438.79" y="55" width="8.39" height="10" fill="#b07219"/>
-<rect x="447.18" y="55" width="7.85" height="10" fill="#dea584"/>
-<rect x="455.03" y="55" width="6.16" height="10" fill="#A97BFF"/>
-<rect x="461.19" y="55" width="4.31" height="10" fill="#8b949e"/>
-<rect x="465.50" y="55" width="2.34" height="10" fill="#00B4AB"/>
+<rect x="25.00" y="55" width="161.27" height="10" fill="#3178c6"/>
+<rect x="186.27" y="55" width="115.81" height="10" fill="#3572A5"/>
+<rect x="302.08" y="55" width="77.02" height="10" fill="#f1e05a"/>
+<rect x="379.10" y="55" width="30.11" height="10" fill="#4F5D95"/>
+<rect x="409.21" y="55" width="17.24" height="10" fill="#00ADD8"/>
+<rect x="426.45" y="55" width="12.37" height="10" fill="#178600"/>
+<rect x="438.82" y="55" width="8.38" height="10" fill="#b07219"/>
+<rect x="447.21" y="55" width="7.84" height="10" fill="#dea584"/>
+<rect x="455.05" y="55" width="6.15" height="10" fill="#A97BFF"/>
+<rect x="461.20" y="55" width="4.31" height="10" fill="#8b949e"/>
+<rect x="465.51" y="55" width="2.33" height="10" fill="#00B4AB"/>
 <rect x="467.84" y="55" width="2.16" height="10" fill="#8b949e"/>
 </g>
 <circle cx="30" cy="95" r="5" fill="#3178c6"/>
-<text x="41" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">TypeScript <tspan fill="#a9b1d6">36.3%</tspan></text>
+<text x="41" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">TypeScript <tspan fill="#a9b1d6">36.2%</tspan></text>
 <circle cx="252" cy="95" r="5" fill="#3572A5"/>
-<text x="263" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Python <tspan fill="#a9b1d6">25.9%</tspan></text>
+<text x="263" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Python <tspan fill="#a9b1d6">26.0%</tspan></text>
 <circle cx="30" cy="119" r="5" fill="#f1e05a"/>
 <text x="41" y="123" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">JavaScript <tspan fill="#a9b1d6">17.3%</tspan></text>
 <circle cx="252" cy="119" r="5" fill="#4F5D95"/>

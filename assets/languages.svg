@@ -2,35 +2,35 @@
 <rect width="495" height="259" rx="6" fill="#1a1b27" stroke="#2f3146"/>
 <text x="25" y="35" fill="#70a5fd" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="18" font-weight="600">Most Used Languages</text>
 <clipPath id="c"><rect x="25" y="55" width="445" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="25.00" y="55" width="161.27" height="10" fill="#3178c6"/>
-<rect x="186.27" y="55" width="115.81" height="10" fill="#3572A5"/>
-<rect x="302.08" y="55" width="77.02" height="10" fill="#f1e05a"/>
-<rect x="379.10" y="55" width="30.11" height="10" fill="#4F5D95"/>
-<rect x="409.21" y="55" width="17.24" height="10" fill="#00ADD8"/>
-<rect x="426.45" y="55" width="12.37" height="10" fill="#178600"/>
-<rect x="438.82" y="55" width="8.38" height="10" fill="#b07219"/>
-<rect x="447.21" y="55" width="7.84" height="10" fill="#dea584"/>
-<rect x="455.05" y="55" width="6.15" height="10" fill="#A97BFF"/>
-<rect x="461.20" y="55" width="4.31" height="10" fill="#8b949e"/>
-<rect x="465.51" y="55" width="2.33" height="10" fill="#00B4AB"/>
-<rect x="467.84" y="55" width="2.16" height="10" fill="#8b949e"/>
+<rect x="25.00" y="55" width="161.28" height="10" fill="#3178c6"/>
+<rect x="186.28" y="55" width="115.55" height="10" fill="#3572A5"/>
+<rect x="301.83" y="55" width="76.30" height="10" fill="#f1e05a"/>
+<rect x="378.13" y="55" width="29.83" height="10" fill="#4F5D95"/>
+<rect x="407.95" y="55" width="18.91" height="10" fill="#00ADD8"/>
+<rect x="426.86" y="55" width="12.25" height="10" fill="#178600"/>
+<rect x="439.12" y="55" width="8.31" height="10" fill="#b07219"/>
+<rect x="447.42" y="55" width="7.77" height="10" fill="#dea584"/>
+<rect x="455.19" y="55" width="6.10" height="10" fill="#A97BFF"/>
+<rect x="461.29" y="55" width="4.27" height="10" fill="#8b949e"/>
+<rect x="465.55" y="55" width="2.31" height="10" fill="#00B4AB"/>
+<rect x="467.86" y="55" width="2.14" height="10" fill="#8b949e"/>
 </g>
 <circle cx="30" cy="95" r="5" fill="#3178c6"/>
 <text x="41" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">TypeScript <tspan fill="#a9b1d6">36.2%</tspan></text>
 <circle cx="252" cy="95" r="5" fill="#3572A5"/>
 <text x="263" y="99" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Python <tspan fill="#a9b1d6">26.0%</tspan></text>
 <circle cx="30" cy="119" r="5" fill="#f1e05a"/>
-<text x="41" y="123" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">JavaScript <tspan fill="#a9b1d6">17.3%</tspan></text>
+<text x="41" y="123" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">JavaScript <tspan fill="#a9b1d6">17.1%</tspan></text>
 <circle cx="252" cy="119" r="5" fill="#4F5D95"/>
-<text x="263" y="123" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">PHP <tspan fill="#a9b1d6">6.8%</tspan></text>
+<text x="263" y="123" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">PHP <tspan fill="#a9b1d6">6.7%</tspan></text>
 <circle cx="30" cy="143" r="5" fill="#00ADD8"/>
-<text x="41" y="147" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Go <tspan fill="#a9b1d6">3.9%</tspan></text>
+<text x="41" y="147" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Go <tspan fill="#a9b1d6">4.2%</tspan></text>
 <circle cx="252" cy="143" r="5" fill="#178600"/>
 <text x="263" y="147" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">C# <tspan fill="#a9b1d6">2.8%</tspan></text>
 <circle cx="30" cy="167" r="5" fill="#b07219"/>
 <text x="41" y="171" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Java <tspan fill="#a9b1d6">1.9%</tspan></text>
 <circle cx="252" cy="167" r="5" fill="#dea584"/>
-<text x="263" y="171" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Rust <tspan fill="#a9b1d6">1.8%</tspan></text>
+<text x="263" y="171" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Rust <tspan fill="#a9b1d6">1.7%</tspan></text>
 <circle cx="30" cy="191" r="5" fill="#A97BFF"/>
 <text x="41" y="195" fill="#38bdae" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">Kotlin <tspan fill="#a9b1d6">1.4%</tspan></text>
 <circle cx="252" cy="191" r="5" fill="#8b949e"/>
